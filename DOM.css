@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 0 1.5rem;
+}
+
+nav .nav-links ul{
+    display: flex;
+    gap: 2rem;
+}
+
+nav .nav-links ul li {
+    list-style: none;
+}
+
+nav .nav-links ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+
+.btn {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: none;
+    background-color: #22adff;
+    border-radius: 10px;
+    display: none;
+    position: absolute;
+    right: 3%;
+    top: 3%;
+    z-index: 1;
+}
+
+nav #nav-links {
+    padding-left: 2rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 230px;
+    height: 100vh;
+    background-color: rgba(255, 255, 200, 0.237);
+    backdrop-filter: blur(3px);
+    display: none;
+}
+
+nav #nav-links ul li {
+    list-style: none;
+}
+
+nav #nav-links ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;
+    padding-top: 3rem;
+    /* display: none; */
+}
+
+/* styling the slider section */
+.slider{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.slider img{
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    /* display: none; */
+}
+
+.slider .controls {
+    z-index: 1;
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.slider 
+
+/* 
+@media (max-width: 768px) {
+    nav #menu-btn .btn {
+        display: block;
+    }
+
+    nav .nav-links ul  {
+        display: none;
+    }
+} */
+
+/* styling the form selection */
+#login {
+    display: flex;
+    flex-direction: column;
+    margin: 3rem;
+    width: 10rem;
+}
+
+input{
+    padding: .5rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}
+
+.icon{
+    position: relative;
+    bottom: 2.5rem;
+    left: 8rem;
+
+}
+
+.icon i{
+    position: absolute;
+    top: 0;
+}
+
+.icon .close{
+    display: none;
+}
+
+.click{
+    padding: .8rem .9rem;
+    font-size: 1rem;
+    border: none;
+    width: 5rem;
+    background-color: #22adff;
+    border-radius: 8px;
+}
+
+#message{
+    margin-bottom: 5rem;
+    margin-left: 5rem;
+}
+
+

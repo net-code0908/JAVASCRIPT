@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./TO-DO-LIST.css">
+</head>
+
+<body>
+
+    <div class="todo-container">
+        <h2>My To-Do List</h2>
+        <div class="input-row">
+            <input type="text" id="taskInput" placeholder="Add a task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+
+
+
+    <script src="./TO-DO-LIST.JS"></script>
+</body>
+
+</html>
+<!-- <div class="todo-container">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Add a task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script>
+    function addTask() {
+      let input = document.getElementById('taskInput');
+      let taskText = input.value.trim();
+      if (taskText === "") return;
+
+      const li = document.createElement('li');
+      li.innerHTML = `${taskText} <button onclick="this.parentElement.remove()">X</button>`;
+      document.getElementById('taskList').appendChild(li);
+
+      input.value = "";
+    }
+  </script>
